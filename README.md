@@ -1,5 +1,7 @@
 # 一笔江山 · Ink Mountains
 
+[在线落笔](https://jasonpeng01.github.io/ink-mountains/) · [下载单文件源码](https://github.com/Jasonpeng01/ink-mountains/raw/refs/heads/main/index.html)
+
 用鼠标或手指画一条山脊，看山石、松树和薄雾顺着笔势出现。整幅画在浏览器里生成。
 
 ![晴岚下的水墨山水与渡船](preview.jpg)
